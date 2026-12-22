@@ -1,0 +1,8 @@
+assembler
+linker
+emulator
+*.exe
+*.o
+*.hex
+lex.yy.cpp
+parser.tab.*
